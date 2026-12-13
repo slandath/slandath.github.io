@@ -17,7 +17,7 @@ title: "Tom Slanda"
 email: tom.slanda@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   My personal website to showcase my projects and portfolio.
-url: https://www.tomslanda.com
+url: https://slandath.github.io
 repository: slandath/slandath.github.io
 github_username: slandath
 remote_theme: mmistakes/minimal-mistakes@4.27.3
