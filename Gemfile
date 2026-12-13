@@ -14,5 +14,6 @@ group :jekyll_plugins do
   gem "jekyll-feed"
   gem "jemoji"
   gem "jekyll-include-cache", group: :jekyll_plugins
+  gem "jekyll-github-metadata", group: :jekyll_plugins
   gem "jekyll-algolia"
 end
