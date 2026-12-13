@@ -1,6 +1,6 @@
-# My Personal Website
+# My Project Portfolio
 
-My personal website to showcase my resume and portfolio.
+A place to showcase my projects.
 
 ## Tech Stack
 [![Jekyll](https://img.shields.io/badge/Jekyll-3.10.0-cc0100?style=for-the-badge&logo=jekyll&logoColor=white)](https://github.com/jekyll/jekyll)
